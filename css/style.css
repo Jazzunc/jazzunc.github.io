@@ -140,7 +140,7 @@ h1 {
   display: block;
   width: 8rem; /* 128px */
   height: 8rem;
-  margin: 0 auto var(--spacing-l);
+  margin: 0 auto var(--spacing-s);
   border-radius: 50%;
   object-fit: cover;
   background-position: center;
@@ -271,7 +271,7 @@ ul li {
   }
 
   .avatar {
-    margin-bottom: var(--spacing-m);
+    margin-bottom: var(--spacing-xs);
   }
 
   section {
