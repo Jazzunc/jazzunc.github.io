@@ -678,3 +678,75 @@ h1 + p, .subtitle {
 .button-bluesky-alt .icon {
   filter: none !important;
 }
+
+/* Responsive Button Sizing & Spacing Overrides */
+.button,
+button {
+  min-height: 3.5rem;
+  padding: 0.95rem 1.35rem;
+  font-size: 1.3125rem; /* 21px */
+}
+
+.icon {
+  width: 1.625rem; /* 26px */
+  height: 1.625rem;
+  margin-right: 0.75rem;
+}
+
+@media (max-width: 34.375rem) { /* phones */
+  .container {
+    width: 100%;
+    max-width: 100%;
+    padding: var(--spacing-m) 1.25rem 0; /* 20px side margins */
+  }
+
+  .button-stack {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .button,
+  button {
+    width: 100%;
+    max-width: none;
+    min-height: 3.75rem;
+    padding: 1rem 1.5rem;
+    font-size: 1.375rem; /* 22px */
+  }
+
+  .icon {
+    width: 1.75rem; /* 28px */
+    height: 1.75rem;
+    margin-right: 0.85rem;
+  }
+}
+
+@media (min-width: 34.375rem) and (max-width: 63.99rem) { /* iPad / tablet */
+  .container {
+    width: 92%;
+    max-width: 34rem;
+  }
+
+  .button-stack {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .button,
+  button {
+    width: 100%;
+    max-width: 28rem;
+    min-height: 3.75rem;
+    padding: 1rem 1.5rem;
+    font-size: 1.375rem;
+  }
+
+  .icon {
+    width: 1.75rem;
+    height: 1.75rem;
+    margin-right: 0.85rem;
+  }
+}
+
